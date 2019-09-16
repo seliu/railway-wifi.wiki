@@ -15,6 +15,16 @@ N:	number of railway lines crossing a station <BR>
 2N+1:	# channels required, when APs at the same station share the same channel <BR>
 3N:	# channels required, when APs at the same station on different lines use different channels <BR>
 
-用演算法配置捷運紅線與綠線所有AP的頻道的結果如下圖所示：
+用演算法配置捷運紅線與綠線所有AP的頻道的結果如下圖所示，主要呈現交會站的部分，因為其他直線部分使用較少頻道：
 ![ Channels Config 400m - Cross ]( https://github.com/seliu/railway-wifi/blob/master/images/Channels%20Config%20400m%20-%20Cross.png )
+
+演算法如下：
+1. Clear current channels from candidate APs list <BR>
+2. Prioritize candidate APs: high degree (interference) first, low available channels first <BR>
+3. Assign channels according to the prioritized APs list <BR>
+3(a) Exclude current channels of neighbor (interference) APs from the AP’s available channels <BR>
+3(b) Assign the top one in available channels to the AP <BR>
+If no available channel left, then leave it empty. Configuration will report it out later. <BR>
+4. Repeat (3a) and (3b) until the prioritized list exhausted <BR>
+
 
