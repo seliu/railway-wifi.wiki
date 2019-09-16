@@ -10,7 +10,7 @@ Welcome to the railway-wifi wiki!
 ![ Interference 400m - Cross ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20400m%20-%20Cross.png )
 
 由上圖可以看出，兩條捷運線的交會站，干擾的程度是 6 個節點的Complete Graph，所以需要最少 6 個頻道才能滿足。經由數學推導，N 條線的交會，其干擾 Graph 需要的最少頻道數為 3N。而若同一站的所有AP都共用一個頻道，則最少所需頻道可以進一步減少為 2N+1。以上的關係可以寫成下面的式子：
-2N + 1 <= (# Channels Lower Bound) <= 3N
+2N + 1 <= (# Channels Lower Bound) <= 3N<BR>
 N:	number of railway lines crossing a station
 2N+1:	APs at the same station share the same channel
 3N:	APs at the same station on different lines use different channels
