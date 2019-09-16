@@ -2,15 +2,15 @@ Welcome to the railway-wifi wiki!
 
 下圖是台北捷運路網圖的一部分，主要呈現的是紅線跟綠線的兩個交會站：
 ![ Metro Taipei R x G ]( https://github.com/seliu/railway-wifi/blob/master/images/Metro%20Taipei%20G%20x%20R.png )
-<BR>
+
 
 假設Wi-Fi AP的布建是每間隔200公尺就邏輯上設一台（實際上可以是幾台共用一個頻道），AP之間的干擾則假設達400公尺。把AP之間的干擾做成Graph，直線軌道的部分會是下圖所示：
 ![ Interference 400m - Line ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20400m%20-%20Line.png )
-<BR>
+
 
 兩條捷運線交會站的干擾做成Graph，則會是下圖所示：
 ![ Interference 400m - Cross ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20400m%20-%20Cross.png )
-<BR>
+
 
 由上圖可以看出，兩條捷運線的交會站，干擾的程度是 6 個節點的Complete Graph，所以需要最少 6 個頻道才能滿足。經由數學推導，N 條線的交會，其干擾 Graph 需要的最少頻道數為 3N。而若同一站的所有AP都共用一個頻道，則最少所需頻道可以進一步減少為 2N+1。以上的關係可以寫成下面的式子：<BR>
 2N+1 <= (# Channels Lower Bound) <= 3N <BR>
@@ -18,9 +18,10 @@ N:	number of railway lines crossing a station <BR>
 2N+1:	# channels required, when APs at the same station share the same channel <BR>
 3N:	# channels required, when APs at the same station on different lines use different channels <BR>
 
+
 用演算法配置捷運紅線與綠線所有AP的頻道的結果如下圖所示，主要呈現交會站的部分，因為其他直線部分使用較少頻道：
 ![ Channels Config 400m - Cross ]( https://github.com/seliu/railway-wifi/blob/master/images/Channels%20Config%20400m%20-%20Cross.png )
-<BR>
+
 
 演算法如下：
 1. Clear current channels from candidate APs list <BR>
