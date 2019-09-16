@@ -15,3 +15,6 @@ N:	number of railway lines crossing a station <BR>
 2N+1:	# channels required, when APs at the same station share the same channel <BR>
 3N:	# channels required, when APs at the same station on different lines use different channels <BR>
 
+用演算法配置捷運紅線與綠線所有AP的頻道的結果如下圖所示：
+![ Channels Config 400m - Cross ]( https://github.com/seliu/railway-wifi/blob/master/images/Channels%20Config%20400m%20-%20Cross.png )
+
