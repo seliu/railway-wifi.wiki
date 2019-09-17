@@ -7,6 +7,7 @@
 
 我們先從簡單的開始做起，假設 AP 的干擾範圍（半徑）與通訊範圍一致，則象山站（R02）至台北101/世貿站（R03）的干擾情況以 Graph 呈現，會如下所示：
 ![ Interference 200m - Line ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20200m%20-%20Line.png )
+
 （節點代表 AP，線段代表連結的兩個 AP 會干擾）
 
 
