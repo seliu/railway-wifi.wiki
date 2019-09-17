@@ -21,11 +21,12 @@
 
 至於交會站的附近（仍以中正紀念堂站為例），一樣有來自其他線的干擾，以 Graph 呈現會如下所示：
 ![ Interference 400m - Cross ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20400m%20-%20Cross.png )
-（其中出現了 6 節點的 Complete Graph，也就是至少要 6 個頻道才能達成互不干擾）
 
-由上圖可以看出，兩條捷運線的交會站，干擾的程度是 6 個節點的Complete Graph，所以需要最少 6 個頻道才能滿足。經由數學推導，N 條線的交會，其干擾 Graph 需要的最少頻道數為 3N。而若同一站的所有AP都共用一個頻道，則最少所需頻道可以進一步減少為 2N+1。以上的關係可以寫成下面的式子：<BR>
+（其中出現了 6 節點的 Complete Graph，此時至少要 6 個頻道才能達成互不干擾）
+
+經由數學的推導，若有 N 條線交會在同一站，其干擾 Graph 需要的最少頻道數為 3N。而若新的技術可以讓同一站的所有 AP 都共用一個頻道，則最少所需頻道可以進一步減少為 2N+1。以上的關係可以寫成下面的式子：<BR>
 2N+1 <= (# Channels Lower Bound) <= 3N <BR>
-N:	number of railway lines crossing a station <BR>
+N:	number of railway lines crossing the station <BR>
 2N+1:	# channels required, when APs at the same station share the same channel <BR>
 3N:	# channels required, when APs at the same station on different lines use different channels <BR>
 
