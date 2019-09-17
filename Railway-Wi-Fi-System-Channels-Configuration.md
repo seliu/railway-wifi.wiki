@@ -5,9 +5,12 @@
 下圖是台北捷運路網圖的一部分，主要呈現的是 R 線跟 G 線的兩個交會站：
 ![ Metro Taipei R x G ]( https://github.com/seliu/railway-wifi/blob/master/images/Metro%20Taipei%20G%20x%20R.png )
 
-假設 AP 的干擾範圍（半徑）與通訊範圍一致。
+我們先從簡單的開始做起，假設 AP 的干擾範圍（半徑）與通訊範圍一致，則路網直線部分的干擾情況以 Graph 呈現如下（節點代表 AP，線段代表連結的兩個 AP 會干擾）：
+![ Interference 200m - Line ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20200m%20-%20Line.png )
 
-假設 AP 的干擾範圍（半徑）是通訊範圍的兩倍。
+
+
+接下來讓事情複雜一些，假設 AP 的干擾範圍（半徑）是通訊範圍的兩倍。
 
 假設Wi-Fi AP的布建是每間隔200公尺就邏輯上設一台（實際上可以是幾台共用一個頻道），AP之間的干擾則假設達400公尺。把AP之間的干擾做成Graph，直線軌道的部分會是下圖所示：
 ![ Interference 400m - Line ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20400m%20-%20Line.png )
