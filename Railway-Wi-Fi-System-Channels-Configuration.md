@@ -1,8 +1,13 @@
-Welcome to the railway-wifi wiki!
+我們以台北捷運為例，說明此演算法如何配置各AP的頻道。
 
-下圖是台北捷運路網圖的一部分，主要呈現的是紅線跟綠線的兩個交會站：
+淡水信義線（R 線）從 R02 至 R28 共有 27 個站，松山新店線（G 線）從 G01 至 G19 共有 19 個站。交會站為中正紀念堂站（R08、G10），與中山站（R11、G14）。
+
+假設每個站與站之間為等距，且沿線各裝設了 10 個 AP（包含該間距的起站），則總共有 442 個 AP，需要被配置相互不干擾的頻道。
+
+下圖是台北捷運路網圖的一部分，主要呈現的是 R 線跟 G 線的兩個交會站：
 ![ Metro Taipei R x G ]( https://github.com/seliu/railway-wifi/blob/master/images/Metro%20Taipei%20G%20x%20R.png )
 
+假設 AP 的干擾範圍（半徑）是通訊範圍的兩倍。
 
 假設Wi-Fi AP的布建是每間隔200公尺就邏輯上設一台（實際上可以是幾台共用一個頻道），AP之間的干擾則假設達400公尺。把AP之間的干擾做成Graph，直線軌道的部分會是下圖所示：
 ![ Interference 400m - Line ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20400m%20-%20Line.png )
