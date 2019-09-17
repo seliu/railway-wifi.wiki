@@ -36,7 +36,10 @@ N:	number of railway lines crossing the station <BR>
 ![ Channels Config 400m - Cross ]( https://github.com/seliu/railway-wifi/blob/master/images/Channels%20Config%20400m%20-%20Cross.png )
 
 
-演算法如下：
+程式的連結在此：
+https://github.com/seliu/railway-wifi/blob/master/Railway%20Wi-Fi%20System%20Channels%20Configuration.ipynb
+
+演算法說明如下：
 1. Clear current channels from candidate APs list <BR>
 2. Prioritize candidate APs: high degree (interference) first, low available channels first <BR>
 3. Assign channels according to the prioritized APs list <BR>
