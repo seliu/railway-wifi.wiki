@@ -20,6 +20,7 @@
 ![ Interference 400m - Line ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20400m%20-%20Line.png )
 
 至於交會站的附近（仍以中正紀念堂站為例），一樣有來自其他線的干擾，以 Graph 呈現會如下所示：
+
 ![ Interference 400m - Cross ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20400m%20-%20Cross.png )
 
 （其中出現了 6 節點的 Complete Graph，此時至少要 6 個頻道才能達成互不干擾）
