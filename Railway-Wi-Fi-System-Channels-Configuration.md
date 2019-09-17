@@ -10,6 +10,9 @@
 
 （節點代表 AP，線段代表連結的兩個 AP 會干擾）
 
+至於交會站的附近（以中正紀念堂站為例），還有來自其他線的干擾，以 Graph 呈現會如下所示：
+![ Interference 200m - Cross ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20200m%20-%20Cross.png )
+
 
 接下來讓事情複雜一些，假設 AP 的干擾範圍（半徑）是通訊範圍的兩倍。
 
