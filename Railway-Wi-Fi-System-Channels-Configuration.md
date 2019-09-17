@@ -5,7 +5,7 @@
 下圖是台北捷運路網圖的一部分，主要呈現的是 R 線跟 G 線的兩個交會站：
 ![ Metro Taipei R x G ]( https://github.com/seliu/railway-wifi/blob/master/images/Metro%20Taipei%20G%20x%20R.png )
 
-我們先從簡單的開始做起，假設 AP 的干擾範圍（半徑）與通訊範圍一致，則象山站（R02）至台北101/世貿站（R03）的干擾情況以 Graph 呈現，會如下所示：
+我們先從簡單的開始做起，假設 AP 的干擾範圍（半徑）與通訊範圍一致，將象山站（R02）至台北101/世貿站（R03）的干擾情況以 Graph 呈現，會如下所示：
 ![ Interference 200m - Line ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20200m%20-%20Line.png )
 
 （節點代表 AP，線段代表連結的兩個 AP 會干擾）
@@ -13,10 +13,10 @@
 至於交會站的附近（以中正紀念堂站為例），還有來自其他線的干擾，以 Graph 呈現會如下所示：
 ![ Interference 200m - Cross ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20200m%20-%20Cross.png )
 
+（其中出現了 4 節點的 Complete Graph，也就是至少要 4 個頻道才能達成互不干擾）
 
-接下來讓事情複雜一些，假設 AP 的干擾範圍（半徑）是通訊範圍的兩倍。
 
-假設Wi-Fi AP的布建是每間隔200公尺就邏輯上設一台（實際上可以是幾台共用一個頻道），AP之間的干擾則假設達400公尺。把AP之間的干擾做成Graph，直線軌道的部分會是下圖所示：
+接下來讓事情複雜一些，假設 AP 的干擾範圍（半徑）是通訊範圍的兩倍，將象山站（R02）至台北101/世貿站（R03）的干擾情況以 Graph 呈現，會如下所示：
 ![ Interference 400m - Line ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20400m%20-%20Line.png )
 
 
