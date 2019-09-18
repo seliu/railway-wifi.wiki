@@ -12,7 +12,7 @@
 
 （節點代表 AP，線段代表連結的兩個 AP 會干擾）
 
-至於交會站的附近（以中正紀念堂站為例），還有來自其他線的干擾，以 Graph 呈現會如下所示：
+至於交會站的附近（以中正紀念堂站為例），還有來自其他線的干擾，以 Graph 呈現會如下圖所示：
 
 ![ Interference 200m - Cross ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20200m%20-%20Cross.png )
 
@@ -29,14 +29,16 @@
 
 （其中出現了 6 節點的 Complete Graph，此時至少要 6 個頻道才能達成互不干擾）
 
-經由數學的推導，若有 N 條線交會在同一站，其干擾 Graph 需要的最少頻道數為 3N。而若新的技術可以讓同一站的所有 AP 都共用一個頻道，則最少所需頻道可以進一步減少為 2N+1。以上的關係可以寫成下面的式子：<BR>
-2N+1 <= (# Channels Lower Bound) <= 3N <BR>
-N:	number of railway lines crossing the station <BR>
-2N+1:	# channels required, when APs at the same station share the same channel <BR>
-3N:	# channels required, when APs at the same station on different lines use different channels <BR>
+經由數學的推導，若有 N 條線交會在同一站，而干擾半徑是通訊半徑的 K 倍，其干擾 Graph 需要的最少頻道數為 N∙(K+1)。而若新的技術可以讓同一站的所有 AP 都共用一個頻道，則最少所需頻道可以進一步減少為 N∙K+1。以上的關係可以寫成下面的式子：<BR>
+N∙K+1 <= (# Channels Lower Bound) <= N∙(K+1) <BR>
+N:	 number of railway lines crossing the station <BR>
+K:	 interference radius / communication radius <BR>
+(N∙K+1): # channels required, when APs at the same station share the same channel <BR>
+N∙(K+1): # channels required, when APs at the same station on different lines use different channels <BR>
 
 
-用演算法配置捷運紅線與綠線所有AP的頻道的結果如下圖所示，主要呈現交會站的部分，其他直線部分由於較單純（使用較少頻道）就不全列入：
+用演算法配置捷運紅線與綠線所有 AP 的頻道的結果如下圖所示，主要呈現交會站的部分，其他直線部分由於較單純（使用較少頻道）就不全列入：
+
 ![ Channels Config 400m - Cross ]( https://github.com/seliu/railway-wifi/blob/master/images/Channels%20Config%20400m%20-%20Cross.png )
 
 
