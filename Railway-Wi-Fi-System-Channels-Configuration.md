@@ -31,10 +31,10 @@
 
 經由數學的推導，若有 N 條線交會在同一站，而干擾半徑是通訊半徑的 K 倍，其干擾 Graph 需要的最少頻道數為 N∙(K+1)。而若新的技術可以讓同一站的所有 AP 都共用一個頻道，則最少所需頻道可以進一步減少為 N∙K+1。以上的關係可以寫成下面的式子：<BR>
 N∙K+1 <= (# Channels Lower Bound) <= N∙(K+1) <BR>
-N:	 number of railway lines crossing the station <BR>
-K:	 interference radius / communication radius <BR>
-(N∙K+1): # channels required, when APs at the same station share the same channel <BR>
-N∙(K+1): # channels required, when APs at the same station on different lines use different channels <BR>
+* N:	 number of railway lines crossing the station <BR>
+* K:	 interference radius / communication radius <BR>
+* (N∙K+1): # channels required, when APs at the same station share the same channel <BR>
+* N∙(K+1): # channels required, when APs at the same station on different lines use different channels <BR>
 
 
 用演算法配置捷運紅線與綠線所有 AP 的頻道的結果如下圖所示，主要呈現交會站的部分，其他直線部分由於較單純（使用較少頻道）就不全列入：
@@ -50,9 +50,9 @@ https://github.com/seliu/railway-wifi/blob/master/Railway%20Wi-Fi%20System%20Cha
 1. Clear current channels from candidate APs list <BR>
 2. Prioritize candidate APs: high degree (interference) first, low available channels first <BR>
 3. Assign channels according to the prioritized APs list <BR>
-3(a) Exclude current channels of neighbor (interference) APs from the AP’s available channels <BR>
-3(b) Assign the top one in available channels to the AP <BR>
-If no available channel left, then leave it empty. Configuration will report it out later. <BR>
-4. Repeat (3a) and (3b) until the prioritized list exhausted <BR>
+(a) Exclude current channels of neighbor (interference) APs from the AP’s available channels <BR>
+(b) Assign the top one in available channels to the AP <BR>
+(c) If no available channel left, then leave it empty. Configuration will report it out later. <BR>
+4. Repeat Step-3 until the prioritized list exhausted <BR>
 
 
