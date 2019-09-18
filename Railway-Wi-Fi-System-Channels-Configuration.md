@@ -3,20 +3,24 @@
 淡水信義線（R 線）從 R02 至 R28 共有 27 個站，松山新店線（G 線）從 G01 至 G19 共有 19 個站，交會站為中正紀念堂站（R08、G10）與中山站（R11、G14）。假設每個站與站之間為等距，且沿線各裝設了 10 個 AP（包含該間距的起站），則總共有 442 個 AP，需要被配置相互不干擾的頻道。
 
 下圖是台北捷運路網圖的一部分，主要呈現的是 R 線跟 G 線的兩個交會站：
+
 ![ Metro Taipei R x G ]( https://github.com/seliu/railway-wifi/blob/master/images/Metro%20Taipei%20G%20x%20R.png )
 
 我們先從簡單的開始做起，假設 AP 的干擾範圍（半徑）與通訊範圍一致，將象山站（R02）至台北101/世貿站（R03）的干擾情況以 Graph 呈現，會如下所示：
+
 ![ Interference 200m - Line ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20200m%20-%20Line.png )
 
 （節點代表 AP，線段代表連結的兩個 AP 會干擾）
 
 至於交會站的附近（以中正紀念堂站為例），還有來自其他線的干擾，以 Graph 呈現會如下所示：
+
 ![ Interference 200m - Cross ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20200m%20-%20Cross.png )
 
 （其中出現了 4 節點的 Complete Graph，也就是至少要 4 個頻道才能達成互不干擾）
 
 
 接下來我們讓事情複雜一些，假設 AP 的干擾範圍（半徑）是通訊範圍的兩倍，將象山站（R02）至台北101/世貿站（R03）的干擾情況以 Graph 呈現，會如下所示：
+
 ![ Interference 400m - Line ]( https://github.com/seliu/railway-wifi/blob/master/images/Interference%20400m%20-%20Line.png )
 
 至於交會站的附近（仍以中正紀念堂站為例），一樣有來自其他線的干擾，以 Graph 呈現會如下所示：
